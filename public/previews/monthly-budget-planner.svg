@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Monthly Budget Planner spreadsheet preview">
+  <rect width="640" height="400" rx="16" fill="#F5F5EF"/>
+  <rect x="20" y="20" width="600" height="360" rx="12" fill="#FFFFFF" stroke="#CFD9C4" stroke-width="1.5"/>
+  <rect x="20" y="20" width="600" height="58" rx="12" fill="#243B2C"/>
+  <rect x="20" y="62" width="600" height="16" fill="#243B2C"/>
+  <rect x="38" y="34" width="220" height="22" rx="11" fill="#C8F36A"/>
+  <text x="50" y="49" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#243B2C">PERSONAL FINANCE · $9</text>
+  <text x="274" y="51" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#F5F5EF">Monthly Budget Planner</text>
+  <rect x="38" y="96" width="564" height="34" rx="6" fill="#E5ECD9"/>
+  <text x="52" y="117" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#243B2C">Category</text>
+  <text x="192" y="117" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#243B2C">Planned</text>
+  <text x="332" y="117" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#243B2C">Actual</text>
+  <text x="472" y="117" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#243B2C">Variance</text>
+  
+  <rect x="38" y="138" width="564" height="40" rx="4" fill="#FFFFFF" stroke="#E5ECD9" stroke-width="1"/>
+  <text x="52" y="163" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="500" fill="#243B2C">Housing</text><text x="192" y="163" font-family="ui-monospace, monospace" font-size="12.5" font-weight="500" fill="#243B2C">$1,450</text><text x="332" y="163" font-family="ui-monospace, monospace" font-size="12.5" font-weight="500" fill="#243B2C">$1,420</text><text x="472" y="163" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#243B2C">+$30</text>
+  <rect x="38" y="184" width="564" height="40" rx="4" fill="#F5F5EF" stroke="#E5ECD9" stroke-width="1"/>
+  <text x="52" y="209" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="500" fill="#243B2C">Groceries</text><text x="192" y="209" font-family="ui-monospace, monospace" font-size="12.5" font-weight="500" fill="#243B2C">$550</text><text x="332" y="209" font-family="ui-monospace, monospace" font-size="12.5" font-weight="500" fill="#243B2C">$518</text><text x="472" y="209" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#243B2C">+$32</text>
+  <rect x="38" y="230" width="564" height="40" rx="4" fill="#FFFFFF" stroke="#E5ECD9" stroke-width="1"/>
+  <text x="52" y="255" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="500" fill="#243B2C">Savings</text><text x="192" y="255" font-family="ui-monospace, monospace" font-size="12.5" font-weight="500" fill="#243B2C">$800</text><text x="332" y="255" font-family="ui-monospace, monospace" font-size="12.5" font-weight="500" fill="#243B2C">$850</text><text x="472" y="255" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#243B2C">+$50</text>
+  <rect x="38" y="290" width="564" height="66" rx="10" fill="#243B2C"/>
+  <text x="56" y="318" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#E5ECD9">AUTOMATED FORMULA SUMMARY</text>
+  <text x="56" y="342" font-family="ui-monospace, monospace" font-size="18" font-weight="700" fill="#C8F36A">31.7% Savings Rate</text>
+  <rect x="444" y="308" width="140" height="30" rx="8" fill="#C8F36A"/>
+  <text x="466" y="327" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#243B2C">.xlsx · Sheets · PDF</text>
+</svg>

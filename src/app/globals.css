@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --sc-forest: #243b2c;
+  --sc-lime: #c8f36a;
+  --sc-lime-hover: #b8ea50;
+  --sc-offwhite: #f5f5ef;
+  --sc-sage: #e5ecd9;
+  --sc-white: #ffffff;
+  --sc-muted: #4a5d50;
+  --sc-border: #cfd9c4;
+}
+
+@theme inline {
+  --color-sc-forest: var(--sc-forest);
+  --color-sc-lime: var(--sc-lime);
+  --color-sc-lime-hover: var(--sc-lime-hover);
+  --color-sc-offwhite: var(--sc-offwhite);
+  --color-sc-sage: var(--sc-sage);
+  --color-sc-muted: var(--sc-muted);
+  --color-sc-border: var(--sc-border);
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--sc-offwhite);
+  color: var(--sc-forest);
+}
+
+body {
+  background-color: var(--sc-offwhite);
+  color: var(--sc-forest);
+  font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--sc-forest);
+  outline-offset: 2px;
+}
+
+[data-surface="dark"] :focus-visible {
+  outline-color: var(--sc-lime);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

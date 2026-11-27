@@ -1,0 +1,25 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js & vercel
+/.next/
+/out/
+/.vercel
+
+# production
+/build
+
+# runtime data & private generated storage (re-generated during build)
+/.data/
+/storage/
+
+# env (never commit real secrets; keep .env.example)
+.env*
+!.env.example
+
+# misc
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
