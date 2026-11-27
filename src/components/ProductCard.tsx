@@ -5,7 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { FileSpreadsheet, ShoppingBag, ArrowUpRight } from "lucide-react";
 import { useCart } from "./CartProvider";
-import { formatUsd } from "@/lib/catalog";
+import { formatUsd, getExternalCheckoutUrl } from "@/lib/catalog";
 
 export interface ProductCardData {
   id: string;
@@ -21,6 +21,7 @@ export interface ProductCardData {
 
 export function ProductCard({ product }: { product: ProductCardData }) {
   const { addItem } = useCart();
+  const externalUrl = getExternalCheckoutUrl(product.slug);
 
   return (
     <article className="group flex flex-col justify-between rounded-2xl border border-[#CFD9C4] bg-white p-5 transition-all duration-200 hover:border-[#243B2C] hover:shadow-md">
@@ -85,23 +86,33 @@ export function ProductCard({ product }: { product: ProductCardData }) {
           <span>View Details</span>
           <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
         </Link>
-        <button
-          type="button"
-          onClick={() =>
-            addItem({
-              productId: product.id,
-              slug: product.slug,
-              title: product.title,
-              priceCents: product.price_cents,
-              category: product.category,
-              previewImage: product.preview_image,
-            })
-          }
-          className="inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-xl bg-[#C8F36A] px-3 text-sm font-semibold text-[#243B2C] hover:bg-[#B8EA50] transition-colors cursor-pointer"
-        >
-          <ShoppingBag className="h-3.5 w-3.5" aria-hidden="true" />
-          <span>Add to Cart</span>
-        </button>
+        {externalUrl ? (
+          <a
+            href={externalUrl}
+            className="inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-xl bg-[#C8F36A] px-3 text-sm font-semibold text-[#243B2C] hover:bg-[#B8EA50] transition-colors cursor-pointer"
+          >
+            <ShoppingBag className="h-3.5 w-3.5" aria-hidden="true" />
+            <span>Add to Cart</span>
+          </a>
+        ) : (
+          <button
+            type="button"
+            onClick={() =>
+              addItem({
+                productId: product.id,
+                slug: product.slug,
+                title: product.title,
+                priceCents: product.price_cents,
+                category: product.category,
+                previewImage: product.preview_image,
+              })
+            }
+            className="inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-xl bg-[#C8F36A] px-3 text-sm font-semibold text-[#243B2C] hover:bg-[#B8EA50] transition-colors cursor-pointer"
+          >
+            <ShoppingBag className="h-3.5 w-3.5" aria-hidden="true" />
+            <span>Add to Cart</span>
+          </button>
+        )}
       </div>
     </article>
   );

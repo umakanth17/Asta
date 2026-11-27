@@ -567,6 +567,15 @@ export const FREE_SAMPLE = {
     "Try our formula-ready category structure for free before buying any full Excel or Google Sheets workbook.",
 };
 
+export const EXTERNAL_PRODUCT_URLS: Record<string, string> = {
+  "sheetcraft-starter-bundle":
+    "https://whop.com/yuno-b9f6/asta-excel-google-sheets-templates-9d/",
+};
+
+export function getExternalCheckoutUrl(slug: string): string | null {
+  return EXTERNAL_PRODUCT_URLS[slug] ?? null;
+}
+
 export function formatUsd(cents: number): string {
   return `$${(cents / 100).toFixed(cents % 100 === 0 ? 0 : 2)}`;
 }

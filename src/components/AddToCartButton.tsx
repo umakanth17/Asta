@@ -3,6 +3,7 @@
 import React from "react";
 import { ShoppingBag } from "lucide-react";
 import { useCart } from "./CartProvider";
+import { getExternalCheckoutUrl } from "@/lib/catalog";
 
 export function AddToCartButton({
   product,
@@ -21,6 +22,17 @@ export function AddToCartButton({
   className?: string;
 }) {
   const { addItem } = useCart();
+  const externalUrl = getExternalCheckoutUrl(product.slug);
+  const baseClass = `inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl bg-[#C8F36A] px-6 py-3 text-sm font-bold text-[#243B2C] hover:bg-[#B8EA50] transition-colors cursor-pointer ${className}`;
+
+  if (externalUrl) {
+    return (
+      <a href={externalUrl} className={baseClass}>
+        <ShoppingBag className="h-4 w-4" aria-hidden="true" />
+        <span>{label}</span>
+      </a>
+    );
+  }
 
   return (
     <button
@@ -35,7 +47,7 @@ export function AddToCartButton({
           previewImage: product.preview_image,
         })
       }
-      className={`inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl bg-[#C8F36A] px-6 py-3 text-sm font-bold text-[#243B2C] hover:bg-[#B8EA50] transition-colors cursor-pointer ${className}`}
+      className={baseClass}
     >
       <ShoppingBag className="h-4 w-4" aria-hidden="true" />
       <span>{label}</span>
